@@ -3,7 +3,7 @@
  "package": "mozversion",
  "version": "1.0.0",
  "title": "مكتبة mozversion للغة APL",
- "description": "مكتبة mozversion للغة APL. كلمات عربية للغة APL تلف حزمة mozversion.",
+ "description": "قراءة إصدار التطبيقات بأسماء عربية: معلومات إصدار Gecko.",
  "entry": "mozversion_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
